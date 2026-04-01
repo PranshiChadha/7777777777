@@ -1,0 +1,33 @@
+# 1) Import the turtle module
+import turtle
+
+# 2) Set up the turtle screen
+screen = turtle.Screen()
+screen.bgcolor("orange")
+
+# 3) Create a turtle object
+board = turtle.Turtle()
+
+# 4) Draw the first triangle
+board.forward(100)
+board.left(120)
+board.forward(100)
+board.left(120)
+board.forward(100)
+
+# 5) Move the turtle without drawing
+board.penup()
+board.right(150)
+board.forward(100)
+
+# 6) Draw the second triangle
+board.pendown()
+board.right(60)
+board.forward(100)
+board.right(120)
+board.forward(100)
+board.right(120)
+board.forward(100)
+
+# 7) Keep the window open
+turtle.done()
